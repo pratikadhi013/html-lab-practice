@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced-form</title>
+</head>
+<body>
+    <form> 
+
+        <!--radio button example-->
+
+        <label> Gender </label><br><br>
+        <input type="radio" name="gender" value="male"></input> male
+        <input type="radio" name="gender" value="female"> </input> female
+        <input type="radio" name="gender" value="other"></input> other <br><br>
+        <hr>
+
+        <!--checkbox example-->
+
+        <label>Subject</label><br><br>
+        <input type="checkbox" name="Subject" value="maths"></input> Maths
+        <input type="checkbox" name="Subject" value="biology"> </input> Biology <br><br>
+        <hr> 
+
+        <!--dropdown example-->
+
+          <label> Faculty:</label>
+          <select name="Faculty">
+            <option value="BBA"> BBA</option>
+            <option value="BBS"> BBS</option>
+            <option value="Bsc.CSIT">Bsc.CSIT</option>
+            <option value="BCA">BCA</option>
+          </select><br><br>
+
+          <!--text area example-->
+
+          <label>Description</label><br>
+          <textarea rows="5" cols="30" style="height:40px;" placeholder="Enter Suggestions"> </textarea> <br> <br>
+          <input type="file" accept=".png , .jpg , .pdf"></input><br><br>
+          <input type="submit" value="register"></input> <br><br>
+    
+          <!--age selector-->
+
+          <label for="age"> Age:</label>
+          <input  id="age" type="range" min="10" max="100" name="age" value="99"> </input>
+          <output  id="age-out">99</output>
+          <script>
+            let age = document.getElementById("age");
+            let ageout = document.getElementById("age-out");
+            age.addEventListener("input", function(){
+                ageout.value = age.value;
+            })
+          </script>
+          
+    </form>
+ 
+</body>
+</html>
