@@ -1,0 +1,46 @@
+p{
+font-family: cursive, Arial, Helvetica, sans-serif;
+}
+
+b{
+     font-family: 'Roboto', sans-serif;
+}
+
+.p {
+    width: 200px;
+    background-color: yellow;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    text-decoration:line-through;
+    text-transform:uppercase;
+    line-height: 2;
+    word-spacing: 20px;
+    letter-spacing: 2px;
+}
+
+a{
+    text-decoration: none;
+    letter-spacing: 8px;
+}
+ol{
+    list-style-type:decimal-leading-zero;
+    list-style-position: inside;
+    max-width: 400px;
+    
+}
+ol li{
+    background-color:teal;
+    color:black;
+    margin: 10px;
+    border-radius: 12px;
+    box-shadow: 4px 4px 10px yellow;
+    padding: 10px 10px;
+}
+li::marker{
+    color: pink;
+    font-size: 40px;
+} 
+
+/* : : is pseudo element
+     : is pseudo class*/
