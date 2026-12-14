@@ -1,0 +1,98 @@
+/* element selector*/
+p {
+    color: rgba(12, 12, 197, 0.652);
+    font-size: 16px;
+}
+
+/* explanation:
+p → targets all <p> elements
+color → sets text color
+font-size → sets size of text*/
+
+/*class selectors*/
+.highlight {
+    background-color: rgba(153, 205, 50, 0.77);
+}
+
+/*Explanation
+    .highlight → targets elements with class="highlight"
+    Multiple elements can share the same class
+ */
+
+/*id selectors*/
+#title {
+    color: rgba(255, 0, 0, 0.626);
+    text-align: center;
+}
+
+/* Explanation
+
+    #title → targets element with id="title"
+    IDs must be unique on the page
+*/
+
+/* group selectoes */
+h1,
+h2,
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Explanation
+
+    h1, h2, p → all h1, h2, and p elements share the same styles
+*/
+
+/*universal selectors */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Explanation
+
+    * → applies style to every element
+    Useful for resetting default browser styles
+*/
+
+/* Descendant Selector */
+div p{
+    color: rgba(0, 128, 0, 0.627);
+}
+/*Explanation
+
+    div p → selects all <p> elements inside any <div>
+    Can be nested multiple levels deep
+ */
+
+ /* Child Selector*/
+ div > p{
+    color: rgba(221, 160, 221, 0.792);
+ }
+ /* Explanation
+
+    div > p → only <p> that are immediate children of <div>
+*/
+/* Sibling Selectors*/
+h1+p{
+    color: rgba(173, 121, 25, 0.638);
+}
+/*explanation
+p immediately after h1 will be styled */
+
+/* General Sibling (~)*/
+h1~p{
+    color: rgba(128, 128, 128, 0.649);
+}
+/* All <p> after <h1> at the same level */
+
+/* Attribute Selectors*/
+/* Select all input elements with type="text" */
+ input[type="text"]{
+    border: 1px solid rgba(0, 0, 0, 0.704);
+ }
+ /* Select all elements with title attribute */
+ [title]{
+    color:rgba(0, 0, 255, 0.616);
+ }
+
