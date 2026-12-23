@@ -1,0 +1,81 @@
+*{
+    padding: 0 0 0 12px;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+}
+
+
+.cl1{
+    height: 300px;
+    width: 360px;
+    background-color: red;
+    z-index: 2;
+    /*display: none; it removes height and width
+     visisbility none doesnt*/
+}
+ .cl1 img{
+    float: right;
+    margin-left: 10px;
+    height: 180px;
+    width: 200px;
+    position: relative;
+    top: 12px;
+    right: 19px;
+    z-index: 1;
+ }
+ .cl1.clear{
+    clear: both;
+ }
+.cl1 .eg1{
+     display:block;
+     background-color: white;
+}
+/* display:block 
+takes the full width available*/
+.cl2{
+    height: 200px;
+    width: 200px;
+    background-color: yellow;
+    
+    /* display:inline
+    Takes only as much width as content
+Does not start on a new line*/
+}
+.cl2 .eg2{
+     display:inline;
+     background-color: white;
+}
+
+.cl3{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    margin: 5px;
+   
+}
+
+.cl3 .eg3{
+   display: inline-block;
+   background-color: white;
+}
+/*display:inline-block 
+Behaves like inline but allows width and height
+Can sit next to other inline-block elements*/
+
+.cl4{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    display: none;
+}
+/*display none 
+hides element completely so diesnt takes any space*/
+
+.cl5{
+    height: 200px;
+    width: 200px;
+    background-color:blueviolet;
+    visibility: hidden;
+}
+/*visibility hidden 
+hides element completely but it takes space*/
